@@ -1,4 +1,4 @@
-# Visit Santa Marta (Framework: Astro + Leaflet)
+# Visit Santa Marta (Astro + Leaflet)
 
 A production-ready baseline for the **Visit Santa Marta** touristic website. The experience is static-first and centered on an interactive Leaflet map with a data-driven sidebar, filters, and a polished Place Card panel.
 
